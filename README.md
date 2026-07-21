@@ -1,4 +1,4 @@
-# 🦊 ZootopiaBattle
+# 🐇🦊 ZootopiaBattle
 
 > 2D 俯视角生存射击游戏 | Qt 6 + C++17
 
